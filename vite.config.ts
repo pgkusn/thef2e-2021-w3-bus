@@ -8,7 +8,7 @@ import UnoCSS from 'unocss/vite'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: process.env.NODE_ENV === 'production' && import.meta.env.VITE_DEPLOY_TARGET === 'github' ? '/thef2e-2021-w3-bus/' : '/',
+  base: process.env.NODE_ENV === 'production' && process.env.VITE_DEPLOY_TARGET === 'github' ? '/thef2e-2021-w3-bus/' : '/',
   plugins: [
     vue(),
     AutoImport({
